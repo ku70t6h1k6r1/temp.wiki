@@ -9,6 +9,7 @@ auth scoreが高い→hub scoreが高いノードからたくさん入力を受�
 * 現状でsqliteで言語のselectした時のレスポンス速度を確認。→まあ早い。
 * 単語一つのは事前に作っておく。
 * 複数単ご対応
+* marahall#dump試す。http://tamata78.hatenablog.com/entry/2015/11/14/214114
 
 
 ### <分析メモ>
