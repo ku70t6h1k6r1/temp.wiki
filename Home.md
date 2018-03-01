@@ -39,3 +39,13 @@ auth scoreが高い→hub scoreが高いノードからたくさん入力を受�
 ### <感想>
 * 全部手で修正しほうが早いのでは
 * 名詞はどのようにxにする？
+
+## Identity Tensor
+1. infant agentが任意のWord Aを受け取る。
+2. 全ての（もしくは一部の）agentがいくつかの関連ワードを提示する。（Cos類似度の閾値決める？）
+3. 提示された各関連ワード群の合成ベクトル（infant agent）とWord AのベクトルのCos類似度算出。
+4. 対象のagent※関連ワード群ベクトル（近いagent←ボルツマン選択的に行う？）をinfant agentが学習する。
+<div>
+※取り込みたい因子としては「質のいいAgentにより多く採用されること＝PageRankが高い」<br />
+→近さ×採用されランク（Authority?）考慮
+</div>
