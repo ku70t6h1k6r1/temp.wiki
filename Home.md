@@ -73,3 +73,7 @@ auth scoreが高い→hub scoreが高いノードからたくさん入力を受�
 ### メモ
 * 採択されないagentは死ぬ。<br />
 * 生き残る為の戦略的な要素（NWスコアを高くするような）を加える。
+
+# 参考URL
+MySQL外部公開  
+http://www.kakiro-web.com/linux/firewalld.html  
