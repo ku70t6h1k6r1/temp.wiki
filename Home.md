@@ -77,3 +77,6 @@ auth scoreが高い→hub scoreが高いノードからたくさん入力を受�
 # 参考URL
 MySQL外部公開  
 http://www.kakiro-web.com/linux/firewalld.html  
+
+Apache Django設定  
+http://akiniwa.hatenablog.jp/entry/2013/09/24/150412  
